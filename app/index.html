@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinor David – Télécharger l'application</title>
+<meta name="description" content="Tehilim, Paracha, Perek Chira, Tikoun HaKlali… avec les commentaires des grands maîtres, en 4 langues. Gratuit sur Android et iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://meiramar22.github.io/kinor-david/app/">
+<meta property="og:title" content="Kinor David – Tehilim, Paracha, Perek Chira">
+<meta property="og:description" content="Étudiez les Tehilim, la Paracha, Perek Chira, le Tikoun HaKlali, Chnayim Mikra… avec les commentaires des grands maîtres, en 4 langues.">
+<meta property="og:image" content="https://meiramar22.github.io/kinor-david/app/og.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<script>
+  (function () {
+    var IOS = "https://apps.apple.com/app/id6839999809";
+    var ANDROID = "https://play.google.com/store/apps/details?id=kinor.david";
+    var ua = navigator.userAgent || "";
+    var isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var isAndroid = /Android/i.test(ua);
+    if (location.search.indexOf("stay") === -1) {
+      if (isIOS) location.replace(IOS);
+      else if (isAndroid) location.replace(ANDROID);
+    }
+  })();
+</script>
+<style>
+  :root { --b: #1f4e96; --ink: #1d2433; --muted: #5b6475; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink);
+    background: linear-gradient(155deg, #1f4e96, #3a78bd); padding: 16px; }
+  .card { background: #fff; border-radius: 20px; padding: 32px 24px; max-width: 420px; width: 100%;
+    text-align: center; box-shadow: 0 12px 40px rgba(0,0,0,.25); }
+  .card img { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { margin: 12px 0 4px; font-size: 26px; }
+  p { margin: 0 0 22px; color: var(--muted); }
+  .he { font-size: 18px; color: var(--b); margin-bottom: 6px; }
+  a.btn { display: block; margin: 10px 0; padding: 14px; border-radius: 12px; background: var(--ink);
+    color: #fff; text-decoration: none; font-weight: 600; }
+  a.btn.play { background: var(--b); }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img src="icon.png" alt="Kinor David">
+    <h1>Kinor David</h1>
+    <div class="he" dir="rtl">כנור דוד</div>
+    <p>Tehilim · Paracha · Perek Chira · Tikoun HaKlali<br>Français · English · Español · Русский · עברית</p>
+    <a class="btn" href="https://apps.apple.com/app/id6839999809"> App Store (iPhone / iPad)</a>
+    <a class="btn play" href="https://play.google.com/store/apps/details?id=kinor.david">▶ Google Play (Android)</a>
+  </main>
+</body>
+</html>
